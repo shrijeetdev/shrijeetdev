@@ -55,6 +55,16 @@ Privacy-first, open source, and they run 100% in your browser. **[All tools →]
 | **[FirmwareLens](https://shrijeetdev.github.io/firmware-lens/)** | IoT security | Binwalk-style firmware entropy and signature analysis in the browser |
 | **[GitHub Achievements](https://shrijeetdev.github.io/github-achievements/)** | Developers | Check badge progress and the next tier for any GitHub user |
 
+## Security knowledge base
+
+Original, practical guides I maintain. Free to read, share and improve.
+
+| Guide | For | Inside |
+|---|---|---|
+| **[Cyber Safety India](https://github.com/shrijeetdev/cyber-safety-india)** | Everyone, parents, shop owners | How UPI, KYC, digital arrest, SIM swap and job scams work, plus exactly what to do (1930, cybercrime.gov.in) |
+| **[IoT Security Handbook](https://github.com/shrijeetdev/iot-security-handbook)** | IoT product teams, assessors | Attack surface, assessment lab, pre-launch checklist, OWASP IoT and ETSI EN 303 645 mapping |
+| **[Parrot OS Field Guide](https://github.com/shrijeetdev/parrot-os-field-guide)** | New and working pentesters | Install, hardening, recon and web testing cheat sheets, engagement templates, learning path |
+
 ## Cybersecurity and ethical hacking
 
 I work on offensive security with a defensive goal: find the weak spot before someone else does, then fix it.
