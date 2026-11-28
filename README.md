@@ -42,6 +42,19 @@ based    : Delhi, India
 | **[scanmyface](https://github.com/shrijeetdev/scanmyface)** | Open source prototype. GlowXLab: guided 3-angle face scan, skin report, routine builder and habit tracking in Next.js. |
 | **Raw CTO** | Raw, unfiltered tech-industry insight on [YouTube](https://www.youtube.com/@rawcto) and [Instagram](https://www.instagram.com/rawcto). |
 
+## Free tools I built
+
+Privacy-first, open source, and they run 100% in your browser. **[All tools →](https://shrijeetdev.github.io/)**
+
+| Tool | For | What it does |
+|---|---|---|
+| **[DocStamp](https://shrijeetdev.github.io/docstamp/)** | Everyone | Watermark and mask Aadhaar, PAN and ID copies with a purpose stamp before sharing |
+| **[MaskPrompt](https://shrijeetdev.github.io/maskprompt/)** | Lawyers, doctors, HR | Mask client and patient data before pasting into ChatGPT, then restore it |
+| **[LeakyPDF](https://shrijeetdev.github.io/leakypdf/)** | Legal, healthcare, government | Find hidden metadata, old versions and unapplied redactions in a PDF |
+| **[KeyLeak](https://shrijeetdev.github.io/keyleak/)** | Developers | Find secret API keys exposed in your website's JavaScript |
+| **[FirmwareLens](https://shrijeetdev.github.io/firmware-lens/)** | IoT security | Binwalk-style firmware entropy and signature analysis in the browser |
+| **[GitHub Achievements](https://shrijeetdev.github.io/github-achievements/)** | Developers | Check badge progress and the next tier for any GitHub user |
+
 ## Cybersecurity and ethical hacking
 
 I work on offensive security with a defensive goal: find the weak spot before someone else does, then fix it.
