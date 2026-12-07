@@ -21,9 +21,9 @@
 
 ## You're a star. Get in my sky.
 
-<a href="https://github.com/shrijeetdev/shrijeetdev/issues/new?title=Add+my+star&body=Just+press+Create.+You+will+be+in+the+sky+in+about+a+minute."><img alt="A night sky of everyone who visited this profile. Click to add your star." src="./sky/sky.svg" width="100%"></a>
+<a href="https://github.com/shrijeetdev/whichstar/issues/new?title=Add+my+star&body=Just+press+Create.+You+will+be+in+the+sky+in+a+few+minutes."><img alt="A night sky of everyone who visited this profile. Click to add your star." src="https://raw.githubusercontent.com/shrijeetdev/whichstar/sky/sky/sky.svg" width="100%"></a>
 
-Click the sky and press Create. In about a minute your GitHub account appears as a real type of star. Every seven visitors form a constellation.
+Click the sky and press Create. Within a few minutes your GitHub account appears as a real type of star. Every seven visitors form a constellation.
 
 Curious first? **[Find out which star you are →](https://shrijeetdev.github.io/whichstar/)**
 
