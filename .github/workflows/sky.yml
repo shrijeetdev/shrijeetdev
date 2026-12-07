@@ -1,0 +1,33 @@
+# Visitors open an issue titled "Add my star" and appear in the sky on my profile.
+# Issue text is never placed in a shell command. See github.com/shrijeetdev/whichstar/tree/main/sky
+name: Living sky
+
+on:
+  issues:
+    types: [opened]
+  schedule:
+    - cron: "43 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+# One run at a time. Each run handles every open request, so nobody is lost in a rush.
+concurrency:
+  group: sky
+
+jobs:
+  sky:
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'Add my star') || startsWith(github.event.issue.title, 'Remove my star')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: shrijeetdev/whichstar/sky@main
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sky
+          git diff --cached --quiet || (git commit -m "Update the sky" && git push)
+      - uses: shrijeetdev/whichstar/sky/reply@main

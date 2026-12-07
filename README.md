@@ -19,6 +19,14 @@
   <a href="https://github.com/shrijeetdev?tab=followers"><img alt="Follow shrijeetdev on GitHub" src="https://img.shields.io/badge/Follow_on_GitHub-111111?style=flat-square&logo=github&logoColor=white"></a>
 </p>
 
+## You're a star. Get in my sky.
+
+<a href="https://github.com/shrijeetdev/shrijeetdev/issues/new?title=Add+my+star&body=Just+press+Create.+You+will+be+in+the+sky+in+about+a+minute."><img alt="A night sky of everyone who visited this profile. Click to add your star." src="./sky/sky.svg" width="100%"></a>
+
+Click the sky and press Create. In about a minute your GitHub account appears as a real type of star. Every seven visitors form a constellation.
+
+Curious first? **[Find out which star you are →](https://shrijeetdev.github.io/whichstar/)**
+
 I'm Shrijeet Singh, a full-stack developer and ethical hacker from Delhi, India. I build and ship products across AI, cybersecurity, web and creator marketing, and I test what I build the way an attacker would. Hands-on with the code, fast on execution, and fussy about design.
 
 ```console
@@ -48,6 +56,7 @@ Privacy-first, open source, and they run 100% in your browser. **[All tools →]
 
 | Tool | For | What it does |
 |---|---|---|
+| **[Which star are you?](https://shrijeetdev.github.io/whichstar/)** | Every GitHub user | See your account as a real type of star, from red dwarf to black hole |
 | **[DocStamp](https://shrijeetdev.github.io/docstamp/)** | Everyone | Watermark and mask Aadhaar, PAN and ID copies with a purpose stamp before sharing |
 | **[MaskPrompt](https://shrijeetdev.github.io/maskprompt/)** | Lawyers, doctors, HR | Mask client and patient data before pasting into ChatGPT, then restore it |
 | **[LeakyPDF](https://shrijeetdev.github.io/leakypdf/)** | Legal, healthcare, government | Find hidden metadata, old versions and unapplied redactions in a PDF |
